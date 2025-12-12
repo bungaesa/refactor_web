@@ -9,24 +9,25 @@
 <body>
     <header id="main-header">
         <h1 class="judul-header">Rental Mobil di Indonesia</h1>
-    <section>
-        <div class="form-card">
-            <label>Lokasi Pengambilan:</label>
-            <input type="text" placeholder="Lokasi Pengambilan">
+        <section>
+            <div class="form-card">
+                <label>Lokasi Pengambilan:</label>
+                <input type="text" placeholder="Lokasi Pengambilan">
 
-            <label>Tanggal Pengambilan:</label>
-            <input type="datetime-local">
+                <label>Tanggal Pengambilan:</label>
+                <input type="datetime-local">
 
-            <label>Tanggal Pengembalian:</label>
-            <input type="datetime-local">
-            <button class="submit-btn">Cari Mobil</button>
-        </div>
-    </section>
+                <label>Tanggal Pengembalian:</label>
+                <input type="datetime-local">
+
+                <button class="submit-btn">Cari Mobil</button>
+            </div>
+        </section>
     </header>
 
     <section class="highlight">
         <h2>Sewa Mobil Jakarta, Lepas Kunci & Rental Terdekat di Osborn</h2>
-        <P>Osborn hadir sebagai solusi sewa mobil Jakarta yang fleksibel dan terpercaya. Kami menyediakan layanan rental mobil harian, mingguan, atau bulanan, sesuai kebutuhan mobilitas Anda.</P>
+        <p>Osborn hadir sebagai solusi sewa mobil Jakarta yang fleksibel dan terpercaya. Kami menyediakan layanan rental mobil harian, mingguan, atau bulanan.</p>
     </section>
 
     <section>
@@ -43,69 +44,30 @@
     <section>
         <h2>Mobil Terlaris</h2>
         <div class="table-wrapper">
-        <table class="table">
-            <thead>
-                <tr>
-                    <th>BRIO</th>
-                    <th>New Avanza</th>
-                    <th>RAIZE</th>
-                </tr>
-            </thead>
-            <tbody>
-            <tr>
-                <td>
-                    Honda <br>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM5Vbc7HzahTCD_CJEPGqKjVgso1LMKau-dQ&s" width="70%"><br>
-                    Rp 447.000/days
-                </td>
-                <td>
-                    Toyota <br>
-                    <img src="https://static.wixstatic.com/media/304dbc_e38bc99264104901b33f72b7e02edefa~mv2.png/v1/fit/w_500,h_500,q_90/file.png" width="35%"><br>
-                    Rp 493.000/days
-                </td>
-                <td>
-                    Toyota <br>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfOeHTubsx5mQTjVQLFeqhlDvNE53rvWvOyw&s" width="70%"><br>
-                    Rp 493.000/days
-                </td>
-            </tr>
-            </tbody>
-        </table>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Mobil</th>
+                        <th>Harga</th>
+                        <th>Sewa</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body"></tbody>
+            </table>
         </div>
     </section>
 
     <section>
         <h2>Mobil Terlaris</h2>
-        <div class="card-container">
-        <div class="card">
-            <h3 class="card-title">BRIO</h3>
-            <P class="card-content">Honda</P>
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM5Vbc7HzahTCD_CJEPGqKjVgso1LMKau-dQ&s" width="20%"><br>
-                    Rp 447.000/days
-            <button class="btn-card">Pesan Sekarang</button>
-        </div>
-        <div class="card">
-            <h3 class="card-title">New Avanza</h3>
-            <P class="card-content">Toyota</P>
-            <img src="https://static.wixstatic.com/media/304dbc_e38bc99264104901b33f72b7e02edefa~mv2.png/v1/fit/w_500,h_500,q_90/file.png" width="20%"><br>
-                    Rp 493.000/days
-            <button class="btn-card">Pesan Sekarang</button>
-        </div>
-        <div class="card">
-            <h3 class="card-title">Raize</h3>
-            <P class="card-content">Toyota</P>
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfOeHTubsx5mQTjVQLFeqhlDvNE53rvWvOyw&s" width="20%"><br>
-                    Rp 493.000/days
-            <button class="btn-card">Pesan Sekarang</button>
-        </div>
-        </div>
+        <div class="card-container" id="card-container"></div>
     </section>
-    
-    
-    <section>
-        <footer>
-            <p class="footer">©2025 OSBORN. All rights reserved</p>
-        </footer>
-    </section>
+
+    <footer>
+        <p class="footer">©2025 OSBORN. All rights reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
